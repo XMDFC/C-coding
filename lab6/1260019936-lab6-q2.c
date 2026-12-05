@@ -12,7 +12,7 @@ int main()
     for(int i=0;i<3;i++)
     {
         printf("Book %d title:",i+1);
-        gets(a[i].title);
+        gets(a[i].title);//老师，这个函数在更高版本的c语言标准中被删除了，是不是不应该用？
         printf("Book %d author:",i+1);
         gets(a[i].author);
         printf("Book %d price:",i+1);

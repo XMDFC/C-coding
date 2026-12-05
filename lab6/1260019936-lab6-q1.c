@@ -26,6 +26,7 @@ int main()
         scanf("%d",&ar[i]);
     }
     sort(ar,N);
+    printf("Sorted:\n");
     for (int i=1;i<=N;i++)
     {
         printf("%d ",ar[i]);

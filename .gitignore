@@ -22,3 +22,6 @@ x86/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+#报告和照片
+*.docx
