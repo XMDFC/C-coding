@@ -4,7 +4,7 @@ void sort(int array[],int n)
     int a=0;
     for(int i=1;i<=n;i++)
     {
-        for(int j=n;j>i+1;j--)
+        for(int j=n;j>=i+1;j--)
         {
             if(array[j]<array[j-1])
             {
@@ -28,7 +28,7 @@ int main()
     sort(ar,N);
     for (int i=1;i<=N;i++)
     {
-        printf("%d\n",ar[i]);
+        printf("%d ",ar[i]);
     }
     return 0;
 }

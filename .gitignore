@@ -1,0 +1,24 @@
+# 编译产物（不同机器编译出来不一样，不该进仓库）
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.dll
+*.lib
+*.a
+*.so
+
+# 构建目录
+Debug/
+Release/
+build/
+x64/
+x86/
+
+# 编辑器与系统临时文件
+.vs/
+*.user
+Thumbs.db
+desktop.ini
+.DS_Store
