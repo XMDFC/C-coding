@@ -8,19 +8,20 @@ struct Book
 };
 int main()
 {
-    struct Book a[4];
-    for(int i=1;i<=3;i++)
+    struct Book a[3];
+    for(int i=0;i<3;i++)
     {
-        printf("Book %d title:",i);
+        printf("Book %d title:",i+1);
         gets(a[i].title);
-        printf("Book %d author:",i);
+        printf("Book %d author:",i+1);
         gets(a[i].author);
-        printf("Book %d price:",i);
-        scanf("%f\n",&a[i].price);
+        printf("Book %d price:",i+1);
+        scanf("%f",&a[i].price);
+        getchar();
     }
-    for(int i=1;i<=3;i++)
+    for(int i=0;i<3;i++)
     {
-        printf("Book %d:\n",i);
+        printf("Book %d:\n",i+1);
         printf("title:%s\n",a[i].title);
         printf("author:%s\n",a[i].author);
         printf("price:%f\n",a[i].price);
