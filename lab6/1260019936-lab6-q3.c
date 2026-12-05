@@ -4,7 +4,7 @@ struct Rectangle
     float length;
     float width;
 };
-float area(int l,int w)
+float area(float l,float w)
 {
     float s=l*w/2;
     return s;
